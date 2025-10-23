@@ -49,13 +49,3 @@ A automação de contas pessoais do WhatsApp (Web ou App) viola diretamente os T
     * Você terá 30 segundos para escanear. Após o login, o script começará o envio.
     * Nas próximas execuções, ele deve logar automaticamente.
 
----
-
-### 🔒 Segurança no GitHub
-
-**NUNCA ENVIE SEUS DADOS PESSOAIS PARA O GITHUB!**
-
-* **`contatos.xlsx`**: Este arquivo contém números de telefone privados.
-* **`whatsapp_perfil/`**: Esta pasta contém sua sessão de login do WhatsApp. Se alguém tiver acesso a ela, pode acessar sua conta.
-
-**Ao enviar para o GitHub, NÃO inclua** esses dois itens. É recomendado criar um arquivo `.gitignore` para bloqueá-los.
